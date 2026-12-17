@@ -244,6 +244,17 @@
     .project-row{ flex-direction:column; align-items:flex-start; gap:12px; }
   }
 
+  .games-head{ display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:16px; }
+  .games-studio{ font-family:var(--font-display); font-size:20px; font-weight:600; color:var(--accent-blue); }
+  .games-role{ font-family:var(--font-mono); font-size:12px; color:var(--text-muted); }
+  .game-row{ background:var(--bg-panel); padding:26px; }
+  .game-top{ display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:10px; }
+  .game-row h3{ font-family:var(--font-display); font-size:19px; font-weight:600; }
+  .game-status{ font-family:var(--font-mono); font-size:11px; color:var(--accent-blue); white-space:nowrap; }
+  .game-row p{ color:var(--text-muted); font-size:15px; margin-bottom:10px; max-width:760px; }
+  .game-row p.game-mine strong{ color:var(--text-primary); font-weight:500; }
+  .game-row .project-tags{ margin-top:14px; }
+
   .timeline-item{
     display:grid;
     grid-template-columns:140px 1fr;
@@ -413,7 +424,36 @@
         <span class="section-tag">03</span>
         <h2>Projects</h2>
       </div>
-      <div class="contact-panel">
+      <div class="games-head">
+        <span class="games-studio">Soonish Games</span>
+        <span class="games-role">Product &amp; Game Developer · product planning and Godot development</span>
+      </div>
+      <div class="projects-grid games-grid">
+        <div class="game-row">
+          <div class="game-top">
+            <h3>Street Beef</h3>
+            <span class="game-status">In development</span>
+          </div>
+          <p>A 2–4 player online multiplayer game. Everyone runs a street food cart in the same city: sell food, bank your cash and be the first to buy the restaurant in the city center, while sabotaging your friends' business along the way.</p>
+          <p class="game-mine"><strong>My part:</strong> planning features and playtests with the team, and building gameplay, UI, audio and multiplayer features.</p>
+          <div class="project-tags">
+            <span class="tag">Godot 4</span><span class="tag">GDScript</span><span class="tag">Online multiplayer</span><span class="tag">Steam P2P</span>
+          </div>
+        </div>
+        <div class="game-row">
+          <div class="game-top">
+            <h3>Son Servis</h3>
+            <span class="game-status">In development</span>
+          </div>
+          <p>A 2-player co-op game. Two friends run a food van at a highway stop on a rainy night: cook and serve customers, take radio orders, protect the camp and earn enough together to hit the road. Played split-screen or online through Steam.</p>
+          <p class="game-mine"><strong>My part:</strong> UI and lobby screens, the game map and testing, including two-computer Steam playtests.</p>
+          <div class="project-tags">
+            <span class="tag">Godot 4</span><span class="tag">GDScript</span><span class="tag">Co-op</span><span class="tag">Steam lobby</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-panel" style="margin-top:32px;">
         <h2>All my projects live on GitHub</h2>
         <p>From systems programming to full-stack apps and team projects — take a look at the code itself.</p>
         <div class="contact-links">
